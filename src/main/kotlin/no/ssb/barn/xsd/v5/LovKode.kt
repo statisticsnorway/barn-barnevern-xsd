@@ -10,8 +10,8 @@ enum class LovKode(private val value: String) {
     BVL("BVL"),
 
     @XmlEnumValue("BVL2021")
-    BVL_2021("BVL2021"),
+    BVL2021("BVL2021"),
 
     @XmlEnumValue("BL1981")
-    BL_1981("BL1981");
+    BL1981("BL1981");
 }
