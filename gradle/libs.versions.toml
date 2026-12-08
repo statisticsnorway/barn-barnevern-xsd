@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.2.21"
+kotlin = "2.3.21"
 jackson = "2.21.3"
 kotest = "6.1.11"
 
