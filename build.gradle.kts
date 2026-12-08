@@ -7,7 +7,7 @@ plugins {
     kotlin("jvm") version libs.versions.kotlin.get()
     `maven-publish`
     id("com.google.cloud.artifactregistry.gradle-plugin") version "2.2.5"
-    id("org.sonarqube") version "7.2.1.6560"
+    id("org.sonarqube") version "7.3.0.8198"
     jacoco
 }
 
@@ -19,6 +19,7 @@ dependencies {
     api(libs.jackson.datatype.jsr310)
 
     testImplementation(libs.kotest.runner.junit5.jvm)
+    testImplementation("io.kotest:kotest-assertions-table:${libs.versions.kotest.get()}")
 }
 
 publishing {
