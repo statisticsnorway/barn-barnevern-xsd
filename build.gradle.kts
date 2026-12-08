@@ -19,6 +19,7 @@ dependencies {
     api(libs.jackson.datatype.jsr310)
 
     testImplementation(libs.kotest.runner.junit5.jvm)
+    testImplementation("io.kotest:kotest-assertions-table:${libs.versions.kotest.get()}")
 }
 
 publishing {
