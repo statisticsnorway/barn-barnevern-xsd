@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.2.21"
-jackson = "2.21.3"
+jackson = "2.23.1"
 kotest = "5.9.1"
 
 [libraries]
